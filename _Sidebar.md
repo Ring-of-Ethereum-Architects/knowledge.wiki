@@ -3,6 +3,8 @@
 * [Outcomes](outcomes)
    * [Compare Libs and Tools](compare-libs-and-tools)
       * [Data Storage](data-storage)
+      * [Dapp devtools](dapp-devtools)
    * [Technology UseCases](technology-usecases)
+      * [ZKSnarks](zksnarks)
    * [Reference Architectures](reference-architectures)
 * [FAQ](faq)
