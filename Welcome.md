@@ -34,9 +34,9 @@ Both "Developer" and "Architect" are roles, not people. It usual for Developer t
 
 ## Our Social Process for Knowledge Aggregation
 Currently we have three running social processes for knowledge aggregation:
-1. Compare Libs and Tools - Developers are comparing tools and libs they are using.
-1. Technology UseCases - Technologists and Scientists are explaining UseCases they have in mind.
-1. Reference Architectures - Project Owners create and share architectures for work-out and verification.
+1. [Compare Libs and Tools](compare-libs-and-tools) - Developers are comparing tools and libs they are using.
+1. [Technology UseCases](technology-usecases) - Technologists and Scientists are explaining UseCases they have in mind.
+1. [Reference Architectures](reference-architectures) - Project Owners create and share architectures for work-out and verification.
 
 All the processes have similar properties:
 * _ItemList_ - it operates on publicly accessible list of items (Libs & tools, UseCases, Reference Architectures).
