@@ -9,5 +9,5 @@
    * [Reference Architectures](reference-architectures)
 * [Resources](Resources)
 * [FAQ](faq)
-* [Sponsorship and incentives](Sponsorship-and-incentivisation)
+* [Sponsorship and Incentives](Sponsorship-and-incentives)
 * [Log of work done](work-done)
