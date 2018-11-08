@@ -9,3 +9,4 @@
    * [Reference Architectures](reference-architectures)
 * [Resources](Resources)
 * [FAQ](faq)
+* [Log of Work Done](work-done)
