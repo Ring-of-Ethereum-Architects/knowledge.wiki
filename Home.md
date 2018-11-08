@@ -39,7 +39,7 @@ Currently we have three running social processes for knowledge aggregation:
 1. [Reference Architectures](reference-architectures) - Project Owners create and share architectures for work-out and verification.
 
 All the processes have similar properties:
-* _ItemList_ - it operates on publicly accessible list of items ([Libs & tools](../Resources#list-of-items), UseCases, Reference Architectures).
+* _ItemList_ - it operates on publicly accessible list of items ([[Libs & tools|Resources#libs--tools]], UseCases, Reference Architectures).
 * _Outcome_ - created shared knowledge, which is useful for all participants.
 * _Contributers_ - experts creating Outcome by sharing their fragmented knowledge and making it accessible to public.
 * _ReputationData_ - meta-data about contribution history, which can be used for building personal opinions and rankings.
