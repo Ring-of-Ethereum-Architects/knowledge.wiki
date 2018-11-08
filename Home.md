@@ -44,4 +44,5 @@ All the processes have similar properties:
 * _Contributers_ - experts creating Outcome by sharing their fragmented knowledge and making it accessible to public.
 * _ReputationData_ - meta-data about contribution history, which can be used for building personal opinions and rankings.
 
-**IMPORTANT:** Ring of Architects is permissionless - anyone can join. There is no any "official" ranking of Architects. <br/>But at the same time any public activity (or inactivity) may be used by someone to build an opinion about others. Therefore anyone can create his own and very subjective ranking using ReputationData provided (or reuse an existing ranking).
+**IMPORTANT:** Ring of Architects is permissionless - anyone can join. There is no any "official" ranking of Architects. 
+ Nevertheless, the _ReputationData_, which is based on history of public activity (or inactivity) may be used by someone to build his own opinion (and ranking) about others.
