@@ -9,4 +9,5 @@ This social process aims to create comparison matrix of Libs and Tools in ethere
 | [@ethernian](ethereum-magicians.org/u/ethernian)  | #solidity #truffle #swarm #TCR #ICO| #storage #TCR #ICO  |
 2. Some _Contributors_ create a task force group for creating a comparison of similar items of the same domain. It can reuse existing comparison aspects or create new one.
 3. They make their work is publicly accessible in [Outcomes](Outcomes). 
-4. The work may be merging with other outcomes by pull request. 
+4. The work may be merged with other outcomes by pull request. 
+5. [So far implemented]: _ReputationData_ gets updated, RewardToken get distributed.
