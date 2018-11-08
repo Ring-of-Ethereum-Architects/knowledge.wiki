@@ -1,4 +1,4 @@
-* [Welcome](Welcome)
+* [Welcome](Home)
 * [List of Architects](list-of-architects)
 * [Outcomes](outcomes)
    * [Compare Libs and Tools](compare-libs-and-tools)
