@@ -7,4 +7,5 @@
    * [Technology UseCases](technology-usecases)
       * [ZKSnarks](zksnarks)
    * [Reference Architectures](reference-architectures)
+* [Resources](Resources)
 * [FAQ](faq)
