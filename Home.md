@@ -33,11 +33,13 @@ In contrast to Developer Role, an Architect does not focus on implementing desir
 Both "Developer" and "Architect" are roles, not people. It usual for an experienced Developer to act as an Architect sometimes. This ambiguity is the key driver of [Knowledge Aggregation Process](#our-social-process-for-knowledge-aggregation)    
 
 ## Our Social Process for Knowledge Aggregation
-Currently we have three social processes for knowledge aggregation running:
-* Compare Projects
-* Technology UseCases
-* Reference Architectures 
+Currently we have three running social processes for knowledge aggregation:
+- Compare Libs and Tools - Developers are comparing tools and libs they are using.
+- Technology UseCases - Technologists and Scientists are explaining UseCases they have in mind.
+- Reference Architectures - Project Owners create and share architectures for work-out and verification.
 
 All the processes have similar properties:
-* they operate on publicly accessible list of projects (UseCases, Reference Architectures)
-* 
+* it operates on publicly accessible list of items (Libs & tools, UseCases, Reference Architectures).
+* there are experts in the community, but the knowledge is fragmented and not accessible for public.
+* sharing knowledge creates benefits for all participants.
+* sharing knowledge improves an expert's publicity and creates personal benefits.
