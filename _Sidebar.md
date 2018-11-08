@@ -1,6 +1,7 @@
 * [Welcome](Welcome)
+* [List of Architects](list-of-architects)
+* [Outcomes](outcomes)
     * [Compare Libs and Tools](compare-libs-and-tools)
     * [Technology UseCases](technology-usecases)
     * [Reference Architectures](reference-architectures)
-* [List of Architects](list-of-architects)
 * [FAQ](faq)
