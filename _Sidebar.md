@@ -1,6 +1,6 @@
 * [Welcome](Home)
 * [List of Architects](list-of-architects)
-* [Work Process](work-process)
+* [Knowledge Aggregation Process](knowledge-aggregation-process)
 * [Outcomes](outcomes)
    * [Compare Libs and Tools](compare-libs-and-tools)
       * [Data Storage](data-storage)
