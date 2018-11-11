@@ -2,10 +2,10 @@
 * [List of Architects](list-of-architects)
 * [Aggregating Knowledge](knowledge-aggregation-process)
 * [Outcomes](outcomes)
-   * Compare: Plasma
-   * Compare: Data Storage
-   * Compare: devtools
-   * Compare: ZKP
+   * [Compare: Plasma](outcome-plasma)
+   * [Compare: Data Storage](outcome-data-storage)
+   * [Compare: devtools](outcome-devtools)
+   * [Compare: ZKP](outcome-zkp)
 * [Resources](Resources)
 * [FAQ](faq)
 * [Sponsorship and Incentives](sponsorship-and-incentives)
