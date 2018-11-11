@@ -2,12 +2,10 @@
 * [List of Architects](list-of-architects)
 * [Aggregating Knowledge](knowledge-aggregation-process)
 * [Outcomes](outcomes)
-   * [Compare Libs and Tools](compare-libs-and-tools)
-      * [Data Storage](data-storage)
-      * [Dapp devtools](dapp-devtools)
-   * [Technology UseCases](technology-usecases)
-      * [ZKSnarks](zksnarks)
-   * [Reference Architectures](reference-architectures)
+   * Compare: Plasma
+   * Compare: Data Storage
+   * Compare: devtools
+   * Compare: ZKP
 * [Resources](Resources)
 * [FAQ](faq)
 * [Sponsorship and Incentives](sponsorship-and-incentives)
