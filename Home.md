@@ -42,7 +42,7 @@ All the processes have similar properties:
 * [_Resources_](https://github.com/Ring-of-Ethereum-Architects/about/wiki/Resources) - it operates on publicly accessible list of items.
 * [_Outcome_](https://github.com/Ring-of-Ethereum-Architects/about/wiki/outcomes) - created shared knowledge, which is useful for all participants.
 * [_Contributers_](https://github.com/Ring-of-Ethereum-Architects/about/wiki/list-of-architects) - experts sharing and aggregating their fragmented knowledge and making it accessible to public.
-* _ReputationData_ - meta-data about contribution history, which can be used for building personal opinions and rankings.
+* [_ReputationData_](https://github.com/Ring-of-Ethereum-Architects/about/wiki/List-of-Architects#reputationdata) - meta-data about contribution history, which can be used for building personal opinions and rankings.
 
 **IMPORTANT:** Ring of Architects is permissionless - anyone can join. There is no any "official" ranking of Architects. 
  Nevertheless, the _ReputationData_, which is based on history of public activity (or inactivity) may be used by someone to build his own opinion (and ranking) about others.
