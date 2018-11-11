@@ -4,4 +4,4 @@ Here are Links to Resources useful for Architect Work
 
 [Ethereum Developer Tools List (by ConsenSys)](https://github.com/ConsenSys/ethereum-developer-tools-list). Kudos to [@wschwab](https://ethereum-magicians.org/u/wschwab)
 
-[https://github.com/gluk64/awesome-zkp](Awesome ZKP). Kudos to [https://github.com/gluk64](@gluk64)
+[Awesome ZKP](https://github.com/gluk64/awesome-zkp). Kudos to [gluk64](https://github.com/gluk64@)
