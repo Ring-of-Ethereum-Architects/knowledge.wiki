@@ -8,7 +8,7 @@ For more details please...
 * ... read the [disambiguation](#disambiguation-what-makes-the-role-of-ethereum-architect-different) to differentiate between the Role of Ethereum Architects and other roles in community. 
 * ... read about [our aggregation knowledge process](#our-social-process-for-knowledge-aggregation) and incentivisation behind it.
 * ... join our *running discussions* at [Ethereum Magician's Forum](https://ethereum-magicians.org/c/working-groups/ethereum-architects) 
-* ... find other FAQs. 
+* ... find other [FAQs](https://github.com/Ring-of-Ethereum-Architects/about/wiki/faq). 
 
 ## Who are Ethereum Architects?
 Ethereum Architect is a role created to serve three needs:
