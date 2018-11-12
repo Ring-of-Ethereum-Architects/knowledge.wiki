@@ -26,7 +26,7 @@ The role of Ethereum Architects serves all the needs. They also create an incent
 For more reading about **our goal and mission**, please read the post [Forming Ring of Architects](https://ethereum-magicians.org/t/forming-a-ring-of-ethereum-architects/947).
 
 ## Disambiguation: what makes the Role of Ethereum Architect different?
-The key and distinguishing property of the Role of Ethereum Architect is the *focus on comparing items or on their interoperability*, usually in context of particular requirements.
+The key and distinguishing property of the Role of Ethereum Architect is the *focus on comparative knowledge and interoperability of parts*, usually in context of particular requirements.
 
 In contrast to Developer Role, an Architect does not focus on implementing desired set of features. The Architect tries to find an existing product with desired feature set. 
 
