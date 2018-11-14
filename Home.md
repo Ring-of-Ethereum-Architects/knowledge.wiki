@@ -1,7 +1,7 @@
 // DISCLAIMER: Work in progress:
 # Welcome to Ring of Ethereum Architects!
 
-Here you will find collection of architectural knowledge maintained by Ring of Ethereum Architects.
+Here you will find collection of [architectural knowledge](/Ring-of-Ethereum-Architects/knowledge) maintained by Ring of Ethereum Architects.
 
 For more details please...
 * ... read this short description [who are Ethereum Architects](#who-are-ethereum-architects). 
