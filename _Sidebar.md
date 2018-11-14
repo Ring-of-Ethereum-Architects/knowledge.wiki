@@ -1,7 +1,7 @@
 * [Welcome](Home)
 * [List of Architects](list-of-architects)
 * [Aggregating Knowledge](knowledge-aggregation-process)
-* [Outcomes](https://github.com/Ring-of-Ethereum-Architects/knowledge#toc)
+* [Knowledge Base](https://github.com/Ring-of-Ethereum-Architects/knowledge#toc)
 * [Resources](Resources)
 * [FAQ](faq)
 * [Sponsorship and Incentives](sponsorship-and-incentives)
