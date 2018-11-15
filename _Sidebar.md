@@ -1,5 +1,5 @@
 * [Welcome](Home)
-* [List of Architects](list-of-architects)
+* [List of Architects](list-of-ethereum-architects)
 * [Work Process](knowledge-aggregation-process)
 * [Knowledge Base](https://github.com/Ring-of-Ethereum-Architects/knowledge#toc)
 * [FAQ](faq)
