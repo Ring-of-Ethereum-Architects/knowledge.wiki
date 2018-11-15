@@ -39,7 +39,7 @@ Currently we have three running social processes for knowledge aggregation:
 1. Project Owners create and share architectures for work-out and verification.
 
 All the processes have similar properties:
-* [_Resources_](https://github.com/Ring-of-Ethereum-Architects/about/wiki/Resources) - it operates on publicly accessible list of items.
+* [_Resources_](https://github.com/Ring-of-Ethereum-Architects/knowledge#resources) - it operates on publicly accessible list of items.
 * [_Outcome_](https://github.com/Ring-of-Ethereum-Architects/knowledge#toc) - created shared knowledge, which is useful for all participants.
 * [_Contributers_](https://github.com/Ring-of-Ethereum-Architects/about/wiki/list-of-architects) - experts sharing and aggregating their fragmented knowledge and making it accessible to public.
 * [_ReputationData_](https://github.com/Ring-of-Ethereum-Architects/about/wiki/List-of-Architects#reputationdata) - meta-data about contribution history, which can be used for building personal opinions and rankings.
