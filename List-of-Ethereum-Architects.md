@@ -1,5 +1,6 @@
 # Please find the list [HERE](https://github.com/Ring-of-Ethereum-Architects/knowledge/blob/master/List-of-Architects.md)
 
+## About
 The list contains Ethereum Architects amoung with their contribution topics and domains of their interests. 
 
 The list aimed to be permissionless - anyone can join (however basic sanity checks applied). The order in the list has no meaning (it is usually in historical order). 
