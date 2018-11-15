@@ -1,4 +1,4 @@
-# You will find the list [HERE](https://github.com/Ring-of-Ethereum-Architects/knowledge/blob/master/List-of-Architects.md)
+# Please find the list [HERE](https://github.com/Ring-of-Ethereum-Architects/knowledge/blob/master/List-of-Architects.md)
 
 The list contains Ethereum Architects amoung with their contribution topics and domains of their interests. 
 
