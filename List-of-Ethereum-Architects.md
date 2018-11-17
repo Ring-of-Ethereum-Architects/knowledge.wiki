@@ -7,7 +7,7 @@ The list aimed to be permissionless - anyone can join (however basic sanity chec
 In order to start contributing, add yourself to the list (creating a pull request). 
 
 
-| contributer | can contribute... | domains of interest... | work done... |
+| Architect | You can ask me about... | I am interested in... | I did... |
 |---|---|---|---|
 | [@ethernian](ethereum-magicians.org/u/ethernian)  | #solidity #truffle #swarm #TCR #ICO| #storage #TCR #ICO  | |
 
