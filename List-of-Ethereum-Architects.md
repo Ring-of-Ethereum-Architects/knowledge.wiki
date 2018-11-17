@@ -9,7 +9,7 @@ In order to start contributing, add yourself to the list (creating a pull reques
 
 | Architect | You can ask me about... | I am interested in... | I did... |
 |---|---|---|---|
-| [@ethernian](ethereum-magicians.org/u/ethernian)  | #solidity #truffle #swarm #TCR #ICO| #storage #TCR #ICO  | this [wiki](list-of-ethereum-architects) |
+| [@ethernian](ethereum-magicians.org/u/ethernian)  | #solidity #truffle #swarm #TCR #ICO| #storage #TCR #ICO  | [this wiki](..) |
 
 ## Ranking
 There is no ranking implied in the list. Nevertheless anyone is free to build his own ranking based on activity (or inactivity) of members.
