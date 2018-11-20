@@ -5,7 +5,7 @@ Here you will find collection of [architectural knowledge](/Ring-of-Ethereum-Arc
 For more details please...
 * ... read this short description [who are Ethereum Architects](#who-are-ethereum-architects). 
 * ... read the [disambiguation](#disambiguation-what-makes-the-role-of-ethereum-architect-different) to differentiate between the Role of Ethereum Architects and other roles in community. 
-* ... read about [our aggregation knowledge process](#our-social-process-for-knowledge-aggregation) and [incentives](https://github.com/Ring-of-Ethereum-Architects/about/wiki/sponsorship-and-incentives) behind it.
+* ... read about [our knowledge aggregation process](#our-social-process-for-knowledge-aggregation) and [incentives](https://github.com/Ring-of-Ethereum-Architects/about/wiki/sponsorship-and-incentives) behind it.
 * ... join our *running discussions* at [Ethereum Magician's Forum](https://ethereum-magicians.org/c/working-groups/ethereum-architects) 
 * ... find other [FAQs](https://github.com/Ring-of-Ethereum-Architects/about/wiki/faq). 
 
